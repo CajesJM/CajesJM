@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm JM 
+# Hi, I'm JM Cajes
 
 ### BS Information Technology Student • Full-Stack & Mobile Developer 
 
