@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 126 36" width="126" height="36" role="img" aria-label="RESUME">
+  <defs>
+    <style type="text/css">
+      @font-face {
+        font-family: 'JetBrains Mono';
+        font-style: normal;
+        font-weight: 600;
+        src: url('data:font/woff2;base64,d09GMgABAAAAAAW0ABAAAAAACsQAAAVZAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbHhwoBmA/U1RBVDYAVBEICooIh1oLKgABNgIkAyoEIAWEXgcgDAcbUAjIxKdw83uxHmSxb05N0Q1WIxXX0FQGwomY087PiUv+uF/pRolG6YKu0o9+GxkUTZVI0fRncRuv7EBPQG5bG8PonGi/OGvBALBADbBgJFgfFQARO6GTqa5t7oYJfK/LMKYQNpsjAAvV69UJbQk2uWfKcZ4dZPshAOyJbD+Ym5IKZhRepnIrF8zCcVwO1nDgz28AmEgcjTLgncfhRA/37/9vA9y/TJETzGUfrAFsDqtDyAnhiJxpDRc2HofJguR+c/NabqhoEypjR5AFF/kYx6HxTV3gFgCnlDaCR+UTYEjneDghowHt6LnCfU5EUY0mdBqG8YvxuPGY8ajxCArlVjNgDAP2CmyMhHnMTlAwh3iYnyYAT4E7DvHMfTwxSxSHwHOcybzBbLaI8GtZFos1bdf69Tar2W4uNK0ngpWftArTCxYyRkbEXrF7iPReubr57LedRCAnpXD422+LzHMp+0AvOWmNOWJVFBkieEvwJj4ilgI7wHFSDRGssCCgizPsxImrqwx3xNra+BPiEW+KJ74O9vA3cJKMyJD1ryYCYQlHeJETWcIQQWSsEHmCrrIh0j8gDkpBgfCrHic9l1yx6byr9vQRXmTEE2t7+sXBS1KpFHqcIxdupSS8OHpBP8bYbgO9J70l0wcgLoGJUZHlTkl3QD1TK3dlHClEDk9VA09KvTKxrqXnSunDn6A9a1EnqJ04cZURCH9VLP2vvz2oX62PeIoiFUZhuAi59+89//69+xbc/Xz+3eUbLyl+8S5Hh8tlb78LHfo7ygFT/Z7C+qZczz7tnfmujlBFYGTWU7fv5HIwGqFStDK4PK74r3W5r/HF0Ka/2RgLRKZrNtVEZmKBxuHYSDhaEdwUiFaERzCk3zFb/tyO2R0flc+i+53H1dbX/KrXD5e5ZtYXGI/KcmBs1ldTO+0PjMqadD6l10syvZHSC6WWo2b/uDsaGJv2o0NPFrxckNST1S9XY3TuLMtZcxfPnWU5aw7terJo6LTCQ68due2go86uHqxBTE8uhVWU6afUfXmFXlysn1H95Sn60rceIWFKijFpdnhpfrjGPGvShCT9Fi366a/17Err5PozlQX99Fd7Cvg2rjsrjkJzzbSPHs5OxwCB1ikfHZPlKB2HD62ZpQqVpXlK5yWZHoB2/ed6RQpPVcvhaUWqP2TXsYdIlRU0UFkuHQJ/9/O6eX9oPNrQoH52pnTUkTnjuafG6beUfkfjKDY3LnjCQ+Waq4pGAr+6cu8/oW9r5+aBldZyaWDaWzN/gIrBZPFZ1Hd4Yd51Bw1u69zUv9xRHh5WfPh5+Un1T/XJZRSaY1pi2qIRaZj6VYlolulEAgDX4GMl/uwDuu8as5f+ZuK4L0kJ77x57YXJJf31n/+K/P82fyb3L4A0/oIvILjXSvztf0X+0/gzeQaq/Bjbj0HkogNtGEI3mtGBUbQjhjK0oBntaEcZ3Ghhv9pG5n4s4W6koQDHLEhwIj/jeJ4aeZjZWmgZlOBrLQsb3tVyKMel0/ywVsB2HK1NQxH6NTZIyOAYTmnZTIV2qcg6ZD6gE8tYxASW0ABNNlahYAp9mCnNYR5a0K5hBQmE4ZL5EphCHApWoCGBEggoUIWPWEYcc3ChDbVoRiNmoEFGHBNQsIQEWrBMELi2GF2YwSIUyFiGimn0YgZxDGyw4IQXJZT1yF1ZKYJGyNGYMIWd680hCRUTiC+yORXTzuoqLGMFB1ySeALsSOAOtuNEN+YxAydeoB1xysZkmFoaiiL5lNgjYZPm5z1raA7KYHUSkyjB1LcscjFY1vUEkP9bolrOmIH3F+12K+9njGNu508BAAA=') format('woff2');
+      }
+    </style>
+    <clipPath id="btn-clip">
+      <rect x="1" y="1" width="124" height="34" rx="7" ry="7" />
+    </clipPath>
+    <linearGradient id="bg-dark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#18181b" />
+      <stop offset="100%" stop-color="#09090b" />
+    </linearGradient>
+    <linearGradient id="pod-red" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ef4444" />
+      <stop offset="100%" stop-color="#dc2626" />
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#btn-clip)">
+    <rect x="0" y="0" width="126" height="36" fill="url(#bg-dark)" />
+    <rect x="0" y="0" width="38" height="36" fill="url(#pod-red)" />
+    <line x1="38" y1="0" x2="38" y2="36" stroke="#ef4444" stroke-opacity="0.75" stroke-width="1" />
+    <g transform="translate(10.5, 9) scale(0.75)">
+      <path fill-rule="evenodd" d="M 5 3 C 4.45 3 4 3.45 4 4 V 20 C 4 20.55 4.45 21 5 21 H 19 C 19.55 21 20 20.55 20 20 V 8.5 L 14.5 3 Z M 7.5 8 H 12.5 V 9.6 H 7.5 Z M 7.5 11.5 H 16.5 V 13.1 H 7.5 Z M 7.5 15 H 16.5 V 16.6 H 7.5 Z" fill="#09090b" />
+    </g>
+    <text x="81.5" y="22" fill="#fafafa" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.1" text-anchor="middle">RESUME</text>
+  </g>
+
+  <rect x="1" y="1" width="124" height="34" rx="7" ry="7" fill="none" stroke="#dc2626" stroke-opacity="0.75" stroke-width="1.3" />
+</svg>

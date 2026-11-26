@@ -21,21 +21,11 @@ I'm **John Mark Cajes** (**JM Cajes**), from Bohol, Philippines 🇵🇭. I'm an
 <h2 align="center">Contacts</h2>
 
 <p align="center">
-  <a href="https://cajesjm.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-DC2626?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="mailto:markcajes24@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-DC2626?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
-  <a href="https://www.linkedin.com/in/john-mark-cajes-197020422/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-DC2626?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://cajesjm.vercel.app/JM-Cajes-Resume.pdf" target="_blank">
-    <img src="https://img.shields.io/badge/Resume-DC2626?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume" />
-  </a>
-  <a href="https://github.com/CajesJM" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-DC2626?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
+  <a href="https://cajesjm.vercel.app/" target="_blank"><img src="./assets/badges/portfolio.svg" alt="Portfolio" /></a>&nbsp;
+  <a href="mailto:markcajes24@gmail.com"><img src="./assets/badges/gmail.svg" alt="Gmail" /></a>&nbsp;
+  <a href="https://www.linkedin.com/in/john-mark-cajes-197020422/" target="_blank"><img src="./assets/badges/linkedin.svg" alt="LinkedIn" /></a>&nbsp;
+  <a href="https://cajesjm.vercel.app/JM-Cajes-Resume.pdf" target="_blank"><img src="./assets/badges/resume.svg" alt="Resume" /></a>&nbsp;
+  <a href="https://github.com/CajesJM" target="_blank"><img src="./assets/badges/github.svg" alt="GitHub" /></a>
 </p>
 
 <!-- Bottom Banner -->
