@@ -18,9 +18,9 @@
   <line x1="147.0" y1="158.0" x2="291.0" y2="158.0" stroke="#27272a" stroke-width="1" />
 
   <!-- Radar Data Polygon -->
-  <polygon points="219.0,86.0 286.9,158.0 219.0,222.0 166.6,158.0" fill="#ef4444" fill-opacity="0.26" stroke="#ef4444" stroke-width="2" stroke-linejoin="round" />
-  <circle cx="219.0" cy="86.0" r="3.5" fill="#ef4444" stroke="#09090b" stroke-width="1.2" /><circle cx="286.9" cy="158.0" r="3.5" fill="#ef4444" stroke="#09090b" stroke-width="1.2" /><circle cx="219.0" cy="222.0" r="3.5" fill="#ef4444" stroke="#09090b" stroke-width="1.2" /><circle cx="166.6" cy="158.0" r="3.5" fill="#ef4444" stroke="#09090b" stroke-width="1.2" />
-  <text x="219.0" y="74.0" fill="#e4e4e7" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="500" text-anchor="middle">CSS</text><text x="303.0" y="162.0" fill="#e4e4e7" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="500" text-anchor="start">TypeScript</text><text x="219.0" y="248.0" fill="#e4e4e7" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="500" text-anchor="middle">HTML</text><text x="135.0" y="162.0" fill="#e4e4e7" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="500" text-anchor="end">JavaScript</text>
+  <polygon points="219.0,86.0 250.6,158.0 219.0,173.1 204.6,158.0" fill="#ef4444" fill-opacity="0.26" stroke="#ef4444" stroke-width="2" stroke-linejoin="round" />
+  <circle cx="219.0" cy="86.0" r="3.5" fill="#ef4444" stroke="#09090b" stroke-width="1.2" /><circle cx="250.6" cy="158.0" r="3.5" fill="#ef4444" stroke="#09090b" stroke-width="1.2" /><circle cx="219.0" cy="173.1" r="3.5" fill="#ef4444" stroke="#09090b" stroke-width="1.2" /><circle cx="204.6" cy="158.0" r="3.5" fill="#ef4444" stroke="#09090b" stroke-width="1.2" />
+  <text x="219.0" y="74.0" fill="#e4e4e7" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="500" text-anchor="middle">TypeScript</text><text x="303.0" y="162.0" fill="#e4e4e7" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="500" text-anchor="start">CSS</text><text x="219.0" y="248.0" fill="#e4e4e7" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="500" text-anchor="middle">HTML</text><text x="135.0" y="162.0" fill="#e4e4e7" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="500" text-anchor="end">JavaScript</text>
 
   <text x="26" y="286" fill="#a1a1aa" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11.5">Code proportion by language, square-root scale</text>
 
@@ -30,33 +30,33 @@
 
   <g clip-path="url(#stacked-bar-clip)">
     <rect x="468.0" y="52" width="386.0" height="7" fill="#27272a" />
-    <rect x="468.00" y="52" width="120.25" height="7" fill="#a855f7" /><rect x="588.25" y="52" width="107.09" height="7" fill="#3b82f6" /><rect x="695.33" y="52" width="94.87" height="7" fill="#f97316" /><rect x="790.21" y="52" width="63.79" height="7" fill="#eab308" />
+    <rect x="468.00" y="52" width="302.21" height="7" fill="#3b82f6" /><rect x="770.21" y="52" width="58.36" height="7" fill="#a855f7" /><rect x="828.57" y="52" width="13.32" height="7" fill="#f97316" /><rect x="841.88" y="52" width="12.12" height="7" fill="#eab308" />
   </g>
 
   <g>
-      <circle cx="473.0" cy="88.0" r="4.5" fill="#a855f7" />
-      <text x="485.0" y="92.0" fill="#f4f4f5" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13.5" font-weight="500">CSS</text>
-      <text x="854.0" y="92.0" fill="#ef4444" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" text-anchor="end">31%</text>
+      <circle cx="473.0" cy="88.0" r="4.5" fill="#3b82f6" />
+      <text x="485.0" y="92.0" fill="#f4f4f5" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13.5" font-weight="500">TypeScript</text>
+      <text x="854.0" y="92.0" fill="#ef4444" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" text-anchor="end">78%</text>
       <rect x="468.0" y="102.0" width="386.0" height="5" rx="2.5" fill="#27272a" />
-      <rect x="468.0" y="102.0" width="120.25" height="5" rx="2.5" fill="#a855f7" />
+      <rect x="468.0" y="102.0" width="302.21" height="5" rx="2.5" fill="#3b82f6" />
     </g><g>
-      <circle cx="473.0" cy="133.0" r="4.5" fill="#3b82f6" />
-      <text x="485.0" y="137.0" fill="#f4f4f5" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13.5" font-weight="500">TypeScript</text>
-      <text x="854.0" y="137.0" fill="#ef4444" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" text-anchor="end">28%</text>
+      <circle cx="473.0" cy="133.0" r="4.5" fill="#a855f7" />
+      <text x="485.0" y="137.0" fill="#f4f4f5" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13.5" font-weight="500">CSS</text>
+      <text x="854.0" y="137.0" fill="#ef4444" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" text-anchor="end">15%</text>
       <rect x="468.0" y="147.0" width="386.0" height="5" rx="2.5" fill="#27272a" />
-      <rect x="468.0" y="147.0" width="107.09" height="5" rx="2.5" fill="#3b82f6" />
+      <rect x="468.0" y="147.0" width="58.36" height="5" rx="2.5" fill="#a855f7" />
     </g><g>
       <circle cx="473.0" cy="178.0" r="4.5" fill="#f97316" />
       <text x="485.0" y="182.0" fill="#f4f4f5" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13.5" font-weight="500">HTML</text>
-      <text x="854.0" y="182.0" fill="#ef4444" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" text-anchor="end">25%</text>
+      <text x="854.0" y="182.0" fill="#ef4444" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" text-anchor="end">3.4%</text>
       <rect x="468.0" y="192.0" width="386.0" height="5" rx="2.5" fill="#27272a" />
-      <rect x="468.0" y="192.0" width="94.87" height="5" rx="2.5" fill="#f97316" />
+      <rect x="468.0" y="192.0" width="13.32" height="5" rx="2.5" fill="#f97316" />
     </g><g>
       <circle cx="473.0" cy="223.0" r="4.5" fill="#eab308" />
       <text x="485.0" y="227.0" fill="#f4f4f5" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="13.5" font-weight="500">JavaScript</text>
-      <text x="854.0" y="227.0" fill="#ef4444" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" text-anchor="end">17%</text>
+      <text x="854.0" y="227.0" fill="#ef4444" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" text-anchor="end">3.1%</text>
       <rect x="468.0" y="237.0" width="386.0" height="5" rx="2.5" fill="#27272a" />
-      <rect x="468.0" y="237.0" width="63.79" height="5" rx="2.5" fill="#eab308" />
+      <rect x="468.0" y="237.0" width="12.12" height="5" rx="2.5" fill="#eab308" />
     </g>
 
   <text x="468" y="286" fill="#a1a1aa" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11.5">updated on 2026-11-26</text>
@@ -65,15 +65,15 @@
   <rect x="6" y="316" width="868" height="96" rx="10" fill="#09090b" stroke="#d4d4d8" stroke-width="1.2" />
   <g>
       <text x="28.0" y="348" fill="#d4d4d8" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.5" font-weight="500">Repositories</text>
-      <text x="28.0" y="388" fill="#ef4444" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="28" font-weight="700">14</text>
+      <text x="28.0" y="388" fill="#ef4444" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="28" font-weight="700">23</text>
     </g><line x1="223.0" y1="330" x2="223.0" y2="398" stroke="#27272a" stroke-width="1" /><g>
       <text x="245.0" y="348" fill="#d4d4d8" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.5" font-weight="500">Commits in the last year</text>
-      <text x="245.0" y="388" fill="#ef4444" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="28" font-weight="700">93</text>
+      <text x="245.0" y="388" fill="#ef4444" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="28" font-weight="700">602</text>
     </g><line x1="440.0" y1="330" x2="440.0" y2="398" stroke="#27272a" stroke-width="1" /><g>
       <text x="462.0" y="348" fill="#d4d4d8" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.5" font-weight="500">Pull requests</text>
-      <text x="462.0" y="388" fill="#ef4444" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="28" font-weight="700">6</text>
+      <text x="462.0" y="388" fill="#ef4444" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="28" font-weight="700">101</text>
     </g><line x1="657.0" y1="330" x2="657.0" y2="398" stroke="#27272a" stroke-width="1" /><g>
       <text x="679.0" y="348" fill="#d4d4d8" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12.5" font-weight="500">Stars earned</text>
-      <text x="679.0" y="388" fill="#ef4444" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="28" font-weight="700">24</text>
+      <text x="679.0" y="388" fill="#ef4444" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="28" font-weight="700">33</text>
     </g>
 </svg>
