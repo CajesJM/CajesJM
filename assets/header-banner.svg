@@ -1,0 +1,377 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="900" height="220" role="img" aria-label="JM Cajes — Full-Stack, Mobile, UI/UX — Bohol, Philippines">
+  <defs>
+    <style type="text/css">
+      @font-face {
+        font-family: 'Space Grotesk';
+        font-style: normal;
+        font-weight: 700;
+        src: url('data:font/woff2;base64,d09GMgABAAAAAAVsABAAAAAACewAAAUSAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhwbgWIcKAZgP1NUQVQqAGwRCAqHFIV7CxgAATYCJAMsBCAFhDoHIAwHGyUIyMSnx816PwltNx+qmoFUdaVOxRRqHqjohjuHMxW6IkL3xDX/cz9ftwaq4wmAL/ouiqqCBj4aULSlbb/KBvqBvgD/BbcRXaNHpHq8loIAUEMAhvU4gfwPAEj5y3iISAFTWFzZCNdxg3kSruAaUl8M/9iANMnqkUJpYLolXcBAAu11HVbgDGcYduX39KTKvyBHAhQpbyvfK++HyXfBgEwMUMB5HU6ARWRQ5fkqDIKVGbjVySIQIfbEGGqFeKzDZDJ2qFoYK9MKoMKfQbqRQnRY2PvFSC2E5bSluIKuvQ8CTOyF/98lG7g1IgogN5b7yeeMnQIBHbZbGBLwdguDwcwPDZsjEqkThANiaQw3BjKwYCsHPK/1hDtYMBBQgHJUwYABjMKEfnD+qvKRslN5XXlVeUi5X7lbuXn4QUYxAVEUuFFCyvryrKuYjgXI9K0xqXcKiMlj8HuBkr/c3V0tCr7ukTTQOVZNDVYHUVk2qMZ2Hpx8jjdqbGcJaznDq62nwMinW6w7iGUnta1DtjcTy7ORfo8+SSw7eKsd4IllY4Pazu8G5OdeE71vug0Yik9Q5nXgicXBW88B8nlq2yCEQj5Xl6CQT9MpfsYTDXhGPkdVtIv2UI5X8Z18N881WR0O0rOeThMKbr737HBKmVI07CCEv+mpQ818Hm99DfI6j4+KsSj7DPX956ntZFDTbafOtdN7zvDWU9zV5pa71w9T25vE8kZGxAHHGYzB5MZ7jnT/4+vp4fvPn4Z8rme9n20k1EZUlJNP8YKlbXjAGGEcHmirDC+k9wiZU1n/Z01lcpmDtmB9sPX/VHGvr3b935fe/Scg6D6d+LPWvd07ISG/WpeUVKFdj2Ejz7y/+NKDspsbKjQX3Xrd5Y9dfut1F1muumrZ6SI+p7CmpLimqfypsprm4pLC2mzPi1yXr7oKvGZ8bXZUf4k+MS0xjk2SFhYqF2qliVkJevtvCwbPBcNvdrnDc7797fl2zw58oElvEJOKU1OTCpu1W64I1tmTEt82mCJerm6NyDPOGLpeDw2OGm4M/yWUeGW+sh4ykK7flsxv160GBV2PSE35dE6OVK2uzpamcsrLxvIypcrYEc+S3LT0kKOD6W9VtsTYc77ctjc59UV4aQzLDeoqU4jRGSFx9/j5Lbz60tYmbXZy+Vh1a8NEGTXrZt1EsdXXf87npcV2oTKteroRC9Hab0TxG63uHVF8Bz4Hx/XBoQlrpan2FDAR4AE4YZMrCADla2ULLjBHQAAwQNo/hxt63LJ+c2HZLwHgnbu0twPAO3dd3ac8/f+7nIObBIETGAAAAdgLT31vFZSn/0viHE/rPpS9Bj34H2AuQQpjhMBK0DN6RDD5SCBq5WtGjRiSi4rxjsUUnXCB8SPWZwA7nYPH2qfAwm3i3fvwZ6wmCMT72EfR4CDVLNLwgJeD2E2tQiD61U7QQq9yRQbUevLYCQq44U61YAAjGMIwzHa9GdMwYRsSuUMm9EHCCKZhptkEFSHvMY4ETEHCEBJRg2JUogHTMKAPAyiBhCmYudeYMIZ46DGFcfSjGQOQOp6awiQEpCABSWaPMk7gpUIPcLWZKEYFMiej6BGHZgs45zQW10asHMMESXZSQCOG4SNjg9o0fxT6OjrzMbt/2M6wJnp81F46hzBSmz8LIxLQRxdPIBGDGIcjJN/gHIOhKzYFTO4/NTkbT/eREP0TQcWpyl1I+bUWvkaUS5/jrgY=') format('woff2');
+      }
+      @font-face {
+        font-family: 'JetBrains Mono';
+        font-style: normal;
+        font-weight: 500;
+        src: url('data:font/woff2;base64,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') format('woff2');
+      }
+      @font-face {
+        font-family: 'JetBrains Mono';
+        font-style: normal;
+        font-weight: 600;
+        src: url('data:font/woff2;base64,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') format('woff2');
+      }
+    </style>
+    <clipPath id="banner-clip">
+      <rect x="2" y="2" width="896" height="216" rx="12" ry="12" />
+    </clipPath>
+
+    <!-- Drifting Ambient Nebula Gradients -->
+    <radialGradient id="nebula-crimson" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ef4444" stop-opacity="0.24" />
+      <stop offset="45%" stop-color="#dc2626" stop-opacity="0.11" />
+      <stop offset="100%" stop-color="#09090b" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="nebula-scarlet" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#b91c1c" stop-opacity="0.20" />
+      <stop offset="55%" stop-color="#7f1d1d" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#09090b" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="nebula-violet" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#6b21a8" stop-opacity="0.16" />
+      <stop offset="50%" stop-color="#991b1b" stop-opacity="0.09" />
+      <stop offset="100%" stop-color="#09090b" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Grid Pulse & Scan Wave Gradients -->
+    <linearGradient id="h-pulse-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ef4444" stop-opacity="0" />
+      <stop offset="50%" stop-color="#ef4444" stop-opacity="0.75" />
+      <stop offset="85%" stop-color="#fca5a5" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#ef4444" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="v-pulse-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ef4444" stop-opacity="0" />
+      <stop offset="50%" stop-color="#ef4444" stop-opacity="0.7" />
+      <stop offset="85%" stop-color="#fca5a5" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#ef4444" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="scan-wave-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ef4444" stop-opacity="0" />
+      <stop offset="50%" stop-color="#ef4444" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#ef4444" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="diag-streak-grad" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="120" y2="-60">
+      <stop offset="0%" stop-color="#ef4444" stop-opacity="0" />
+      <stop offset="55%" stop-color="#ef4444" stop-opacity="0.35" />
+      <stop offset="88%" stop-color="#fafafa" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#fafafa" stop-opacity="0" />
+    </linearGradient>
+
+    <!-- Radar Spotlight & Sweep Cone -->
+    <radialGradient id="crimson-spotlight" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ef4444" stop-opacity="0.48" />
+      <stop offset="45%" stop-color="#dc2626" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#09090b" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="radar-sweep-grad" gradientUnits="userSpaceOnUse" x1="327" y1="-17" x2="380" y2="110">
+      <stop offset="0%" stop-color="#ef4444" stop-opacity="0" />
+      <stop offset="100%" stop-color="#ef4444" stop-opacity="0.26" />
+    </linearGradient>
+
+    <!-- Raven Sheen & Readability Scrim -->
+    <linearGradient id="raven-sheen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#27272a" />
+      <stop offset="50%" stop-color="#18181b" />
+      <stop offset="100%" stop-color="#09090b" />
+    </linearGradient>
+    <linearGradient id="top-fade" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#09090b" stop-opacity="0" />
+      <stop offset="45%" stop-color="#09090b" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#09090b" stop-opacity="0.55" />
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#banner-clip)">
+    <!-- 1. Base Obsidian Canvas -->
+    <rect x="0" y="0" width="900" height="220" fill="#09090b" />
+
+    <!-- 2. Drifting Ambient Nebula / Atmospheric Video Backdrop -->
+    <g>
+      <circle cx="240" cy="110" r="240" fill="url(#nebula-crimson)">
+        <animateTransform attributeName="transform" type="translate" values="0,0; 130,-28; 50,24; -35,10; 0,0" dur="17s" begin="-4s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="560" cy="115" r="260" fill="url(#nebula-scarlet)">
+        <animateTransform attributeName="transform" type="translate" values="0,0; -110,22; -45,-30; 70,12; 0,0" dur="21s" begin="-9s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="760" cy="165" r="210" fill="url(#nebula-violet)">
+        <animateTransform attributeName="transform" type="translate" values="0,0; -95,-40; 45,-55; 25,20; 0,0" dur="25s" begin="-13s" repeatCount="indefinite" />
+      </circle>
+    </g>
+
+    <!-- 3. Architectural Swiss Grid + Live Telemetry Data Pulses -->
+    <g stroke="#ffffff" stroke-opacity="0.05" stroke-width="1">
+      <line x1="90" y1="0" x2="90" y2="220" />
+      <line x1="180" y1="0" x2="180" y2="220" />
+      <line x1="270" y1="0" x2="270" y2="220" />
+      <line x1="360" y1="0" x2="360" y2="220" />
+      <line x1="450" y1="0" x2="450" y2="220" />
+      <line x1="540" y1="0" x2="540" y2="220" />
+      <line x1="630" y1="0" x2="630" y2="220" />
+      <line x1="720" y1="0" x2="720" y2="220" />
+      <line x1="810" y1="0" x2="810" y2="220" />
+      <line x1="0" y1="55" x2="900" y2="55" />
+      <line x1="0" y1="110" x2="900" y2="110" />
+      <line x1="0" y1="165" x2="900" y2="165" />
+    </g>
+
+    <!-- Horizontal Grid Telemetry Pulses -->
+    <rect x="-130" y="54.25" width="120" height="1.5" fill="url(#h-pulse-grad)">
+      <animate attributeName="x" from="-130" to="920" dur="5.8s" begin="-1.4s" repeatCount="indefinite" />
+    </rect>
+    <rect x="-130" y="109.25" width="120" height="1.5" fill="url(#h-pulse-grad)">
+      <animate attributeName="x" from="-130" to="920" dur="7.4s" begin="-4.1s" repeatCount="indefinite" />
+    </rect>
+    <rect x="-130" y="164.25" width="120" height="1.5" fill="url(#h-pulse-grad)">
+      <animate attributeName="x" from="-130" to="920" dur="9.2s" begin="-6.7s" repeatCount="indefinite" />
+    </rect>
+
+    <!-- Vertical Grid Telemetry Pulses -->
+    <rect x="359.25" y="-70" width="1.5" height="65" fill="url(#v-pulse-grad)">
+      <animate attributeName="y" from="-70" to="240" dur="6.5s" begin="-2.2s" repeatCount="indefinite" />
+    </rect>
+    <rect x="539.25" y="-70" width="1.5" height="65" fill="url(#v-pulse-grad)">
+      <animate attributeName="y" from="-70" to="240" dur="8.1s" begin="-5.3s" repeatCount="indefinite" />
+    </rect>
+    <rect x="719.25" y="-70" width="1.5" height="65" fill="url(#v-pulse-grad)">
+      <animate attributeName="y" from="-70" to="240" dur="10.3s" begin="-3.8s" repeatCount="indefinite" />
+    </rect>
+
+    <!-- Subtle Hologram Scan Wave -->
+    <rect x="0" y="-45" width="900" height="42" fill="url(#scan-wave-grad)">
+      <animate attributeName="y" from="-45" to="235" dur="9s" begin="-3s" repeatCount="indefinite" />
+    </rect>
+
+    <!-- 4. Live Signal Orbit Radar System centered at (200, 110) -->
+    <!-- Breathing Radial Spotlight -->
+    <circle cx="200" cy="110" r="150" fill="url(#crimson-spotlight)">
+      <animate attributeName="opacity" values="0.78;1;0.78" dur="5s" repeatCount="indefinite" />
+    </circle>
+
+    <!-- Expanding Sonar Pulse Ripples -->
+    <circle cx="200" cy="110" r="56" fill="none" stroke="#ef4444" stroke-width="1.2" stroke-opacity="0.5">
+      <animate attributeName="r" from="56" to="215" dur="4.6s" begin="0s" repeatCount="indefinite" />
+      <animate attributeName="stroke-opacity" from="0.5" to="0" dur="4.6s" begin="0s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="200" cy="110" r="56" fill="none" stroke="#ef4444" stroke-width="1.2" stroke-opacity="0.5">
+      <animate attributeName="r" from="56" to="215" dur="4.6s" begin="-2.3s" repeatCount="indefinite" />
+      <animate attributeName="stroke-opacity" from="0.5" to="0" dur="4.6s" begin="-2.3s" repeatCount="indefinite" />
+    </circle>
+
+    <!-- Rotating Radar Sweep Cone -->
+    <g>
+      <path d="M 200 110 L 327.3 -17.3 A 180 180 0 0 1 380 110 Z" fill="url(#radar-sweep-grad)" />
+      <line x1="200" y1="110" x2="380" y2="110" stroke="#ef4444" stroke-opacity="0.55" stroke-width="1.2" />
+      <animateTransform attributeName="transform" type="rotate" from="0 200 110" to="360 200 110" dur="7s" repeatCount="indefinite" />
+    </g>
+
+    <!-- Core Crimson Disc & Crosshair Axes -->
+    <circle cx="200" cy="110" r="56" fill="#dc2626" fill-opacity="0.88" />
+    <line x1="200" y1="0" x2="200" y2="220" stroke="#ffffff" stroke-opacity="0.10" stroke-width="1" />
+    <line x1="20" y1="110" x2="390" y2="110" stroke="#ffffff" stroke-opacity="0.10" stroke-width="1" />
+
+    <!-- Rotating Concentric Orbital Rings & Orbiting Nodes -->
+    <circle cx="200" cy="110" r="78" fill="none" stroke="#ffffff" stroke-opacity="0.15" stroke-width="1" stroke-dasharray="4 4">
+      <animateTransform attributeName="transform" type="rotate" from="0 200 110" to="360 200 110" dur="28s" repeatCount="indefinite" />
+    </circle>
+
+    <circle cx="200" cy="110" r="108" fill="none" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1" />
+    <g>
+      <circle cx="200" cy="2" r="4" fill="#09090b" stroke="#ffffff" stroke-width="1.6" />
+      <circle cx="200" cy="2" r="1.5" fill="#ffffff" />
+      <circle cx="308" cy="110" r="2.5" fill="#ffffff" fill-opacity="0.75" />
+      <animateTransform attributeName="transform" type="rotate" from="0 200 110" to="360 200 110" dur="18s" begin="-4s" repeatCount="indefinite" />
+    </g>
+
+    <circle cx="200" cy="110" r="142" fill="none" stroke="#ffffff" stroke-opacity="0.10" stroke-width="1" stroke-dasharray="2 5">
+      <animateTransform attributeName="transform" type="rotate" from="360 200 110" to="0 200 110" dur="42s" repeatCount="indefinite" />
+    </circle>
+    <g>
+      <circle cx="342" cy="110" r="4.5" fill="#09090b" stroke="#ef4444" stroke-width="1.6" />
+      <circle cx="342" cy="110" r="1.8" fill="#ef4444" />
+      <animateTransform attributeName="transform" type="rotate" from="360 200 110" to="0 200 110" dur="24s" begin="-7s" repeatCount="indefinite" />
+    </g>
+
+    <circle cx="200" cy="110" r="178" fill="none" stroke="#ef4444" stroke-opacity="0.16" stroke-width="1" />
+    <g>
+      <circle cx="200" cy="288" r="3" fill="#ef4444" fill-opacity="0.9" />
+      <circle cx="200" cy="288" r="6" fill="#ef4444" fill-opacity="0.22" />
+      <animateTransform attributeName="transform" type="rotate" from="0 200 110" to="360 200 110" dur="34s" begin="-19s" repeatCount="indefinite" />
+    </g>
+
+    <!-- 5. Drifting Embers / Particles & Diagonal Light Streaks -->
+    <g>
+      <circle cx="48" cy="195" r="1.4" fill="#ef4444">
+        <animate attributeName="opacity" values="0;0.85;0" dur="7s" begin="-1.2s" repeatCount="indefinite" />
+        <animateTransform attributeName="transform" type="translate" from="0,0" to="28,-95" dur="7s" begin="-1.2s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="96" cy="208" r="1.1" fill="#fafafa">
+        <animate attributeName="opacity" values="0;0.65;0" dur="9s" begin="-3.5s" repeatCount="indefinite" />
+        <animateTransform attributeName="transform" type="translate" from="0,0" to="18,-110" dur="9s" begin="-3.5s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="148" cy="182" r="1.8" fill="#f87171">
+        <animate attributeName="opacity" values="0;0.80;0" dur="6.5s" begin="-2.1s" repeatCount="indefinite" />
+        <animateTransform attributeName="transform" type="translate" from="0,0" to="-22,-88" dur="6.5s" begin="-2.1s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="235" cy="205" r="1.3" fill="#ef4444">
+        <animate attributeName="opacity" values="0;0.85;0" dur="8.3s" begin="-5.0s" repeatCount="indefinite" />
+        <animateTransform attributeName="transform" type="translate" from="0,0" to="35,-120" dur="8.3s" begin="-5.0s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="288" cy="190" r="1.0" fill="#e4e4e7">
+        <animate attributeName="opacity" values="0;0.60;0" dur="10.5s" begin="-4.4s" repeatCount="indefinite" />
+        <animateTransform attributeName="transform" type="translate" from="0,0" to="24,-105" dur="10.5s" begin="-4.4s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="336" cy="212" r="2.1" fill="#ef4444">
+        <animate attributeName="opacity" values="0;0.75;0" dur="11.2s" begin="-7.8s" repeatCount="indefinite" />
+        <animateTransform attributeName="transform" type="translate" from="0,0" to="42,-140" dur="11.2s" begin="-7.8s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="392" cy="176" r="1.2" fill="#f87171">
+        <animate attributeName="opacity" values="0;0.85;0" dur="7.6s" begin="-0.9s" repeatCount="indefinite" />
+        <animateTransform attributeName="transform" type="translate" from="0,0" to="30,-96" dur="7.6s" begin="-0.9s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="445" cy="210" r="1.5" fill="#fafafa">
+        <animate attributeName="opacity" values="0;0.55;0" dur="12.4s" begin="-6.2s" repeatCount="indefinite" />
+        <animateTransform attributeName="transform" type="translate" from="0,0" to="45,-135" dur="12.4s" begin="-6.2s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="502" cy="198" r="1.7" fill="#ef4444">
+        <animate attributeName="opacity" values="0;0.80;0" dur="8.9s" begin="-3.1s" repeatCount="indefinite" />
+        <animateTransform attributeName="transform" type="translate" from="0,0" to="26,-115" dur="8.9s" begin="-3.1s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="556" cy="214" r="1.1" fill="#e4e4e7">
+        <animate attributeName="opacity" values="0;0.65;0" dur="13.1s" begin="-9.4s" repeatCount="indefinite" />
+        <animateTransform attributeName="transform" type="translate" from="0,0" to="34,-145" dur="13.1s" begin="-9.4s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="612" cy="188" r="2.2" fill="#ef4444">
+        <animate attributeName="opacity" values="0;0.70;0" dur="9.7s" begin="-5.6s" repeatCount="indefinite" />
+        <animateTransform attributeName="transform" type="translate" from="0,0" to="38,-122" dur="9.7s" begin="-5.6s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="668" cy="204" r="1.3" fill="#f87171">
+        <animate attributeName="opacity" values="0;0.85;0" dur="6.8s" begin="-2.7s" repeatCount="indefinite" />
+        <animateTransform attributeName="transform" type="translate" from="0,0" to="20,-100" dur="6.8s" begin="-2.7s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="718" cy="212" r="1.0" fill="#fafafa">
+        <animate attributeName="opacity" values="0;0.60;0" dur="11.8s" begin="-8.1s" repeatCount="indefinite" />
+        <animateTransform attributeName="transform" type="translate" from="0,0" to="30,-138" dur="11.8s" begin="-8.1s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="764" cy="184" r="1.9" fill="#ef4444">
+        <animate attributeName="opacity" values="0;0.78;0" dur="8.1s" begin="-1.6s" repeatCount="indefinite" />
+        <animateTransform attributeName="transform" type="translate" from="0,0" to="25,-112" dur="8.1s" begin="-1.6s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="812" cy="206" r="1.4" fill="#e4e4e7">
+        <animate attributeName="opacity" values="0;0.65;0" dur="10.2s" begin="-6.9s" repeatCount="indefinite" />
+        <animateTransform attributeName="transform" type="translate" from="0,0" to="28,-126" dur="10.2s" begin="-6.9s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="848" cy="192" r="2.4" fill="#f87171">
+        <animate attributeName="opacity" values="0;0.72;0" dur="13.7s" begin="-10.2s" repeatCount="indefinite" />
+        <animateTransform attributeName="transform" type="translate" from="0,0" to="-18,-132" dur="13.7s" begin="-10.2s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="872" cy="158" r="1.2" fill="#ef4444">
+        <animate attributeName="opacity" values="0;0.85;0" dur="6.1s" begin="-4.0s" repeatCount="indefinite" />
+        <animateTransform attributeName="transform" type="translate" from="0,0" to="-24,-92" dur="6.1s" begin="-4.0s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="420" cy="148" r="1.5" fill="#fafafa">
+        <animate attributeName="opacity" values="0;0.55;0" dur="14.0s" begin="-11.5s" repeatCount="indefinite" />
+        <animateTransform attributeName="transform" type="translate" from="0,0" to="48,-108" dur="14.0s" begin="-11.5s" repeatCount="indefinite" />
+      </circle>
+    </g>
+
+    <!-- Diagonal Light Streaks Across Right Half -->
+    <g>
+      <g>
+        <line x1="0" y1="0" x2="120" y2="-60" stroke="url(#diag-streak-grad)" stroke-width="1.3" stroke-linecap="round" />
+        <animateTransform attributeName="transform" type="translate" from="240,260" to="920,-80" dur="7s" begin="-2.0s" repeatCount="indefinite" />
+      </g>
+      <g>
+        <line x1="0" y1="0" x2="120" y2="-60" stroke="url(#diag-streak-grad)" stroke-width="1.1" stroke-linecap="round" opacity="0.75" />
+        <animateTransform attributeName="transform" type="translate" from="320,280" to="960,-40" dur="11s" begin="-6.5s" repeatCount="indefinite" />
+      </g>
+      <g>
+        <line x1="0" y1="0" x2="120" y2="-60" stroke="url(#diag-streak-grad)" stroke-width="1.4" stroke-linecap="round" opacity="0.65" />
+        <animateTransform attributeName="transform" type="translate" from="280,220" to="940,-110" dur="15s" begin="-11.0s" repeatCount="indefinite" />
+      </g>
+    </g>
+
+    <!-- 6. Animated Corvus (Raven) Silhouette -->
+    <g transform="translate(200, 110)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; 0,-3.5; 0,0; 0,2.5; 0,0" dur="5.5s" repeatCount="indefinite" />
+        <!-- Left Wing -->
+        <path d="M -8 6 C -26 -10, -54 -34, -84 -42 C -68 -24, -58 -14, -44 -4 C -58 -8, -72 -8, -80 -5 C -58 2, -38 8, -14 16 Z"
+              fill="url(#raven-sheen)" stroke="#ef4444" stroke-opacity="0.55" stroke-width="1" stroke-linejoin="round" />
+        <!-- Right Wing -->
+        <path d="M 8 4 C 28 -14, 58 -36, 86 -40 C 70 -22, 60 -12, 46 -2 C 60 -5, 72 -5, 80 -1 C 58 6, 36 10, 14 16 Z"
+              fill="url(#raven-sheen)" stroke="#ef4444" stroke-opacity="0.55" stroke-width="1" stroke-linejoin="round" />
+        <!-- Body & Tail -->
+        <path d="M -10 10 C -6 -2, 6 -4, 12 8 L 22 44 L 8 36 L 0 48 L -7 35 L -20 42 Z"
+              fill="#111113" stroke="#d4d4d8" stroke-opacity="0.35" stroke-width="0.9" stroke-linejoin="round" />
+        <!-- Head & Beak -->
+        <path d="M -5 0 C -4 -11, 6 -13, 12 -6 L 23 -4 L 12 2 Z"
+              fill="#18181b" stroke="#d4d4d8" stroke-opacity="0.45" stroke-width="0.9" stroke-linejoin="round" />
+        <!-- Crimson Eye & Pulsing Glow Halo -->
+        <circle cx="8" cy="-5" r="3.5" fill="#ef4444" fill-opacity="0.28">
+          <animate attributeName="r" values="2.8;5.2;2.8" dur="2.6s" repeatCount="indefinite" />
+          <animate attributeName="fill-opacity" values="0.20;0.55;0.20" dur="2.6s" repeatCount="indefinite" />
+        </circle>
+        <circle cx="8" cy="-5" r="1.4" fill="#ef4444" />
+      </g>
+    </g>
+
+    <!-- 7. Balanced Readability Scrim on Right Half -->
+    <rect x="300" y="0" width="600" height="220" fill="url(#top-fade)" />
+
+    <!-- 8. Foreground HUD Elements -->
+    <!-- Top-Right Status Pill -->
+    <g transform="translate(698, 20)">
+      <rect x="0" y="0" width="180" height="24" rx="12" fill="#18181b" fill-opacity="0.9" stroke="#3f3f46" stroke-width="1" />
+      <circle cx="15" cy="12" r="3.5" fill="none" stroke="#ef4444" stroke-width="1.2" opacity="0.75">
+        <animate attributeName="r" values="3.5;9" dur="2s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0.75;0" dur="2s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="15" cy="12" r="3.5" fill="#ef4444" />
+      <text x="27" y="15.5" fill="#a1a1aa" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="0.8">OPEN TO NEW PROJECTS</text>
+    </g>
+
+    <!-- Main 3-Line Banner Typography -->
+    <g transform="translate(415, 102)">
+      <text x="0" y="0" fill="#fafafa" font-family="'Space Grotesk', system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="48" font-weight="700" letter-spacing="-1.2">JM Cajes</text>
+      <text x="2" y="34" fill="#ef4444" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="18" font-weight="600" letter-spacing="0.3">Full-Stack · Mobile · UI/UX</text>
+      <text x="2" y="64" fill="#e4e4e7" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="500" letter-spacing="0.3">Bohol, Philippines<tspan fill="#ef4444">_<animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.51;1" dur="1.1s" repeatCount="indefinite" /></tspan></text>
+    </g>
+
+    <!-- Bottom-Right Live Signal Telemetry Equalizer -->
+    <g transform="translate(752, 186)">
+      <rect x="0" y="4" width="2.5" height="7" rx="1" fill="#ef4444" fill-opacity="0.85">
+        <animate attributeName="height" values="4;10;5;9;4" dur="0.9s" repeatCount="indefinite" />
+        <animate attributeName="y" values="7;1;6;2;7" dur="0.9s" repeatCount="indefinite" />
+      </rect>
+      <rect x="5" y="2" width="2.5" height="9" rx="1" fill="#ef4444" fill-opacity="0.85">
+        <animate attributeName="height" values="9;3;11;6;9" dur="1.15s" repeatCount="indefinite" />
+        <animate attributeName="y" values="2;8;0;5;2" dur="1.15s" repeatCount="indefinite" />
+      </rect>
+      <rect x="10" y="5" width="2.5" height="6" rx="1" fill="#ef4444" fill-opacity="0.85">
+        <animate attributeName="height" values="5;11;4;8;5" dur="1.05s" repeatCount="indefinite" />
+        <animate attributeName="y" values="6;0;7;3;6" dur="1.05s" repeatCount="indefinite" />
+      </rect>
+      <rect x="15" y="3" width="2.5" height="8" rx="1" fill="#ef4444" fill-opacity="0.85">
+        <animate attributeName="height" values="8;4;10;3;8" dur="1.3s" repeatCount="indefinite" />
+        <animate attributeName="y" values="3;7;1;8;3" dur="1.3s" repeatCount="indefinite" />
+      </rect>
+      <rect x="20" y="6" width="2.5" height="5" rx="1" fill="#ef4444" fill-opacity="0.85">
+        <animate attributeName="height" values="3;9;6;10;3" dur="1.4s" repeatCount="indefinite" />
+        <animate attributeName="y" values="8;2;5;1;8" dur="1.4s" repeatCount="indefinite" />
+      </rect>
+      <text x="30" y="10" fill="#71717a" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="1.2">SIGNAL · LIVE</text>
+    </g>
+  </g>
+
+  <!-- 9. Crisp Outer Rounded Border -->
+  <rect x="2" y="2" width="896" height="216" rx="12" ry="12" fill="none" stroke="#d4d4d8" stroke-width="1.5" />
+</svg>

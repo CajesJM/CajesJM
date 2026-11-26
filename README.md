@@ -1,70 +1,44 @@
-<div align="center">
-
-# Hi, I'm JM Cajes
-
-### BS Information Technology Student • Full-Stack & Mobile Developer 
-
-I study at **Trinidad Municipal College** and build practical web app and mobile applications—from campus attendance and OJT tools to e-commerce, transport safety, and small language-model experiments.
-
-[![GitHub](https://img.shields.io/badge/GitHub-CajesJM-181717?style=for-the-badge&logo=github)](https://github.com/CajesJM)
-[![Facebook](https://img.shields.io/badge/Facebook-Connect-0866FF?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/arissuuu1)
-
-</div>
-
-## About Me
-
--  Taking **BS in Information Technology** at **Trinidad Municipal College**
--  Building full-stack systems with **React, TypeScript, Node.js, Firebase, and PostgreSQL**
--  Exploring cross-platform development with **React Native, Expo, and Flutter**
--  Experimenting with **Python-based language models** and **Gemini-powered applications**
--  Interested in **UI/UX design, prototyping, graphics, and responsive interfaces**
--  Currently developing **TriSafe**, a QR-based transport verification and safety platform for Trinidad, Bohol
-
-## Tech Stack
-
-### Languages
-
-<p>
-  <img src="https://skillicons.dev/icons?i=ts,js,python,php,html,css,dart&theme=dark" alt="TypeScript, JavaScript, Python, PHP, HTML, CSS, and Dart" />
+<!-- Top Banner -->
+<p align="center">
+  <img src="./assets/header-banner.svg" alt="JM Cajes — Full-Stack Developer" width="100%" />
 </p>
 
-### Frontend & Mobile
+<h2 align="center">About Me</h2>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=react,tailwind,vite,flutter&theme=dark" alt="React, Tailwind CSS, Vite, and Flutter" />
+I'm **John Mark Cajes** (**JM Cajes**), from Bohol, Philippines 🇵🇭. I'm an Information Technology student and full-stack developer building practical, reliable web and mobile systems for real users.
+
+- 🚀 **Building now:** Web & mobile systems for [Wipe It Good Trading](https://wipeitgoodtrading.vercel.app/), plus cross-platform apps like [TMC Connect](https://cajes-jm-tmc-connect.vercel.app/) and [OwlTrack](https://ojtlogdance.vercel.app/)
+- 🌎 **Focus:** Full-stack web (`React`, `Next.js`, `Node.js`, `PostgreSQL`), mobile apps (`React Native`, `Flutter`), **UI/UX**, and practical **AI**
+- 🤝 **Open to:** New projects, freelance work, and collaborations
+- 💬 **Any questions?** Explore my [portfolio](https://cajesjm.vercel.app/) or reach out below!
+
+<h2 align="center">Languages and activity</h2>
+
+<p align="center">
+  <img src="./assets/stats.svg" alt="Languages and activity" width="100%" />
 </p>
 
-`React Native` • `Expo` • `Expo Router` • `React Router` • `Responsive UI`
+<h2 align="center">Contacts</h2>
 
-### Backend & Data
-
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,laravel,firebase,postgres,prisma&theme=dark" alt="Node.js, Express, NestJS, Laravel, Firebase, PostgreSQL, and Prisma" />
+<p align="center">
+  <a href="https://cajesjm.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-DC2626?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="mailto:markcajes24@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-DC2626?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+  <a href="https://www.linkedin.com/in/john-mark-cajes-197020422/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-DC2626?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://cajesjm.vercel.app/JM-Cajes-Resume.pdf" target="_blank">
+    <img src="https://img.shields.io/badge/Resume-DC2626?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume" />
+  </a>
+  <a href="https://github.com/CajesJM" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-DC2626?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
 </p>
 
-### Tools & Design
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,docker,vercel,figma,vscode&theme=dark" alt="Git, GitHub, Docker, Vercel, Figma, and VS Code" />
+<!-- Bottom Banner -->
+<p align="center">
+  <img src="./assets/footer-banner.svg" alt="Signal Orbit — Corvus" width="100%" />
 </p>
-
-Also familiar with **Figma prototyping and Smart Animate** and **AutoCAD basics**.
-
-## GitHub Activity
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=CajesJM&show_icons=true&theme=tokyonight&hide_border=true" alt="JM's GitHub statistics" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CajesJM&layout=compact&theme=tokyonight&hide_border=true" alt="JM's most-used public repository languages" />
-
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=CajesJM&theme=tokyo-night&hide_border=true" alt="JM's GitHub contribution activity graph" />
-
-</div>    
-
----
-
-<div align="center">
-
-*Always learning, always building..*
-
-</div>
