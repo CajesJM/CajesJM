@@ -5,7 +5,7 @@
 
 <h2 align="center">About Me</h2>
 
-I'm **John Mark Cajes** (**JM Cajes**), from Bohol, Philippines 🇵🇭. I'm an Information Technology student and full-stack developer building practical, reliable web and mobile systems for real users.
+I'm **John Mark Cajes** (**JM Cajes**), from Bohol, Philippines. I'm an Information Technology student and full-stack developer building practical, reliable web and mobile systems for real users.
 
 - 🚀 **Building now:** Web & mobile systems for [Wipe It Good Trading](https://wipeitgoodtrading.vercel.app/), plus cross-platform apps like [TMC Connect](https://cajes-jm-tmc-connect.vercel.app/) and [OwlTrack](https://ojtlogdance.vercel.app/)
 - 🌎 **Focus:** Full-stack web (`React`, `Next.js`, `Node.js`, `PostgreSQL`), mobile apps (`React Native`, `Flutter`), **UI/UX**, and practical **AI**
