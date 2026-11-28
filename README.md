@@ -3,7 +3,9 @@
   <img src="./assets/header-banner.svg" alt="JM Cajes — Full-Stack Developer" width="100%" />
 </p>
 
-<h2 align="center">About Me</h2>
+<p align="center">
+  <img src="./assets/sections/about-me.svg" alt="01 / About Me" width="100%" />
+</p>
 
 I'm **John Mark Cajes** (**JM Cajes**), from Bohol, Philippines. I'm an Information Technology student and full-stack developer building practical, reliable web and mobile systems for real users.
 
@@ -12,13 +14,25 @@ I'm **John Mark Cajes** (**JM Cajes**), from Bohol, Philippines. I'm an Informat
 - 🤝 **Open to:** New projects, freelance work, and collaborations
 - 💬 **Any questions?** Explore my [portfolio](https://cajesjm.vercel.app/) or reach out below!
 
-<h2 align="center">Languages and activity</h2>
+<p align="center">
+  <img src="./assets/sections/tech-stack.svg" alt="02 / Tech Stack" width="100%" />
+</p>
+
+<p align="center">
+  <img src="./assets/tech-stack.svg" alt="Tech Stack" width="100%" />
+</p>
+
+<p align="center">
+  <img src="./assets/sections/languages-activity.svg" alt="03 / Languages and Activity" width="100%" />
+</p>
 
 <p align="center">
   <img src="./assets/stats.svg" alt="Languages and activity" width="100%" />
 </p>
 
-<h2 align="center">Contacts</h2>
+<p align="center">
+  <img src="./assets/sections/contacts.svg" alt="04 / Contacts" width="100%" />
+</p>
 
 <p align="center">
   <a href="https://cajesjm.vercel.app/" target="_blank"><img src="./assets/badges/portfolio.svg" alt="Portfolio" /></a>&nbsp;
@@ -27,6 +41,8 @@ I'm **John Mark Cajes** (**JM Cajes**), from Bohol, Philippines. I'm an Informat
   <a href="https://cajesjm.vercel.app/JM-Cajes-Resume.pdf" target="_blank"><img src="./assets/badges/resume.svg" alt="Resume" /></a>&nbsp;
   <a href="https://github.com/CajesJM" target="_blank"><img src="./assets/badges/github.svg" alt="GitHub" /></a>
 </p>
+
+<br />
 
 <!-- Bottom Banner -->
 <p align="center">
