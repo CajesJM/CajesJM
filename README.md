@@ -12,7 +12,7 @@ I'm **John Mark Cajes** (**JM Cajes**), from Bohol, Philippines. I'm an Informat
 - 🚀 **Building now:** Web & mobile systems for [Wipe It Good Trading](https://wipeitgoodtrading.vercel.app/), plus cross-platform apps like [TMC Connect](https://cajes-jm-tmc-connect.vercel.app/) and [OwlTrack](https://ojtlogdance.vercel.app/)
 - 🌎 **Focus:** Full-stack web (`React`, `Next.js`, `Node.js`, `PostgreSQL`), mobile apps (`React Native`, `Flutter`), **UI/UX**, and practical **AI**
 - 🤝 **Open to:** New projects, freelance work, and collaborations
-- 💬 **Any questions?** Explore my [portfolio](https://cajesjm.vercel.app/) or reach out below!
+- 💬 **Any questions?** Explore my [portfolio](https://cajesjm.vercel.app/) or reach out below!!
 
 <p align="center">
   <img src="./assets/sections/tech-stack.svg" alt="02 / Tech Stack" width="100%" />
