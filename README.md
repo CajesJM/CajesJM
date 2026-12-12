@@ -13,7 +13,7 @@ I'm **John Mark Cajes** (**JM Cajes**), from Bohol, Philippines. I'm an Informat
 - 🌎 **Focus:** Full-stack web (`React`, `Next.js`, `Node.js`, `PostgreSQL`), mobile apps (`React Native`, `Flutter`), **UI/UX**, and practical **AI**
 - 🤝 **Open to:** New projects, freelance work, and collaborations
 - 💬 **Any questions?** Explore my [portfolio](https://cajesjm.vercel.app/) or reach out below!!
-
+ 
 <p align="center">
   <img src="./assets/sections/tech-stack.svg" alt="02 / Tech Stack" width="100%" />
 </p>
