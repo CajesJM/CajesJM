@@ -31,7 +31,7 @@ I'm **John Mark Cajes** (**JM Cajes**), from Bohol, Philippines. I'm an Informat
 </p>
 
 <p align="center">
-  <img src="./assets/sections/contacts.svg" alt="04 / Contacts" width="100%" />
+  <img src="./assets/sections/contacts.svg" alt="04 / Contacts" width="100%" />  
 </p>
 
 <p align="center">
