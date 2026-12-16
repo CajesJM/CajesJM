@@ -15,7 +15,7 @@ I'm **John Mark Cajes** (**JM Cajes**), from Bohol, Philippines. I'm an Informat
 - 💬 **Any questions?** Explore my [portfolio](https://cajesjm.vercel.app/) or reach out below!!
  
 <p align="center">
-  <img src="./assets/sections/tech-stack.svg" alt="02 / Tech Stack" width="100%" />
+  <img src="./assets/sections/tech-stack.svg" alt="02 / Tech Stack" width="100%" /> 
 </p>
 
 <p align="center">
