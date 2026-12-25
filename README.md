@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/sections/about-me.svg" alt="01 / About Me" width="100%" />
+  <img src="./assets/sections/about-me.svg" alt="01 / About Me"  width="100%" />
 </p>
 
 I'm **John Mark Cajes** (**JM Cajes**), from Bohol, Philippines. I'm an Information Technology student and full-stack developer building practical, reliable web and mobile systems for real users.
